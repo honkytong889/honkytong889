@@ -1,21 +1,18 @@
 # honkyton889
 ## 🛠️ My Creative Toolbox
 
-<p align="center">
-  <img src="https://skillicons.dev" />
-</p>
+![Skill Icons](https://skillicons.dev)
 
-<p align="center">
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-</p>
+![JavaScript](https://shields.io)
+![CSS](https://shields.io)
+![HTML](https://shields.io)
 
-<p align="center">
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-</p>
+![Scrum](https://shields.io)
+![GitHub](https://shields.io)
+![Creativity](https://shields.io)
+
+
+
 
 ## My latest Projects
 
