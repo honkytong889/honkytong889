@@ -1,15 +1,7 @@
 # honkyton889
 ## 🛠️ My Creative Toolbox
 
-![Skill Icons](https://skillicons.dev)
 
-![JavaScript](https://shields.io)
-![CSS](https://shields.io)
-![HTML](https://shields.io)
-
-![Scrum](https://shields.io)
-![GitHub](https://shields.io)
-![Creativity](https://shields.io)
 
 
 
