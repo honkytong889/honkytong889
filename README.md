@@ -2,6 +2,10 @@
 ## 🛠️ My Creative Toolbox
 
 
+![Skill Icons](./icons.svg)
+
+![JavaScript](./badge-js.svg)
+
 
 
 
