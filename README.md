@@ -1,4 +1,4 @@
-# honkyton889
+# honkyton889 (Stefan Friggemann)
 ##  🛠️ My Creative Toolbox
 <p align="center">
   <a href="https://skillicons.dev">
