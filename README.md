@@ -1,7 +1,11 @@
 # honkyton889
 ## 🛠️ My Creative Toolbox
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=js,html,css,github,firebase" />
+  </a>
+</p>
 
-[![My Skills](https://skillicons.dev/icons?i=js,html,css,)](https://skillicons.dev)
 
 ## My latest Projects
 
