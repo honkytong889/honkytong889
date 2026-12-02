@@ -2,9 +2,11 @@
 ## 🛠️ My Creative Toolbox
 
 
-![Skill Icons](./icons.svg)
-
-![JavaScript](./badge-js.svg)
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev" />
+  </a>
+</p>
 
 
 
