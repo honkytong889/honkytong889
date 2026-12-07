@@ -9,7 +9,7 @@
 
 ## My latest Projects
 
-* 📋 [Join](https://github.com/kerollosalex3-cloud/join-3302): Task management meets teamwork
+* 📋 [Join](https://github.com/honkytong889/join-3302): Task management meets teamwork
 * 🍔 [burgerHouse](https://github.com/honkytong889/burgerHouse): Web project built with CSS
 * 📸 [Fotogram](https://github.com/honkytong889/Fotogram): Interactive photo gallery project
 * ✈️ [Travel Blog](https://github.com/honkytong889/Travel-Blog-Collaborative-development-project-using-Git-workflow-): Collaborative travel blog website
